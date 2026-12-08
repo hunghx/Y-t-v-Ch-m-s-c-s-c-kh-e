@@ -1,6 +1,3 @@
-Chào các bạn\! Với vai trò là **Giảng viên hướng dẫn đồ án kiêm Kiến trúc sư giải pháp (Solution Architect)**, tôi đã tổng hợp toàn bộ phân tích nghiệp vụ từ các hệ thống y tế thương mại lớn như **Epic EHR** 1, 2, **athenaOne** 3, 4, **Oracle Health** 5, 6, **FPT.eHospital** 7 và **VNPT Healthcare** 8, 9 để đóng gói thành **Bộ đề bài & Nghiệp vụ chuẩn cho Đồ án Sinh viên** (Dự án: **Hệ thống Quản lý Khám chữa bệnh & Bệnh án điện tử \- MediCore HIS/EMR**).  
-Đề bài này được thiết kế theo lộ trình **8–12 tuần (4–6 Sprints)**, phân chia làm **3 Cấp độ rõ ràng** để các nhóm dễ dàng phân kỳ triển khai, đảm bảo từ luồng cơ bản đến các quy tắc thực tế phức tạp.
-
 ### TỔNG QUAN ĐỀ BÀI: HỆ THỐNG MEDICORE HIS/EMR
 
 \+-----------------------------------------------------------------------------------+  
