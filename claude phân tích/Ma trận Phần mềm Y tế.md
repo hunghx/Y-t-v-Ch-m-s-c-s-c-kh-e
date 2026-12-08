@@ -1,5 +1,3 @@
-
-
 ### BẢNG MA TRẬN TÍNH NĂNG CHUNG (FEATURE MATRIX TABLE)
 
 Nhóm Phân hệ / Tính năng,Epic EHR,athenaOne,Oracle Health,FPT.eHospital,VNPT Healthcare,Phân loại Nghiệp vụ  
