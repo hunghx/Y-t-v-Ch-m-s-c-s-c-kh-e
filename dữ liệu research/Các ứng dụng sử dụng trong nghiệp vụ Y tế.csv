@@ -1,0 +1,6 @@
+"Module của bạn","Epic","athenaOne","FPT/VNPT"
+"1. Tiếp nhận bệnh nhân","Prelude","Collector","Phân hệ tiếp đón"
+"2. Đặt lịch, lịch bác sĩ","Cadence","Scheduling, waitlist","Đặt lịch, khám"
+"3. Hồ sơ, lịch sử khám","EpicCare","Clinicals","EMR"
+"4. Thuốc, vật tư","Willow","Hạn chế","Dược, kho"
+"5. Điều phối phòng khám","Grand Central, ASAP","Practice management","Quản lý khoa, phòng"
