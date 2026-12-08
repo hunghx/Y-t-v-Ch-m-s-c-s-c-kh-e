@@ -1,5 +1,4 @@
-Chào các bạn\! Với vai trò là **Giảng viên hướng dẫn đồ án kiêm Kiến trúc sư giải pháp (Solution Architect)**, tôi xin gửi tới các bạn bản **Đối chiếu & Bảng Ma trận tính năng chung (Common Feature Matrix)** dựa trên toàn bộ 5 hệ thống phần mềm y tế thương mại tiêu biểu trong nguồn dữ liệu: **Epic EHR**, **athenaOne**, **Oracle Health**, **FPT.eHospital** và **VNPT Healthcare** 1-5.  
-Bản đối chiếu này giúp đội ngũ làm đồ án (**BA**, **Dev**, **Tester**) định hình rõ đâu là **nghiệp vụ lõi bắt buộc (Must-have Core)** phải xây dựng trong học kỳ, và đâu là các **tính năng mở rộng nâng cao (Nice-to-have / Differentiators)** để ghi điểm xuất sắc.
+
 
 ### BẢNG MA TRẬN TÍNH NĂNG CHUNG (FEATURE MATRIX TABLE)
 
