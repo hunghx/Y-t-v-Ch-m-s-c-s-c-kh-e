@@ -1,18 +1,18 @@
 ### BẢNG MA TRẬN TÍNH NĂNG CHUNG (FEATURE MATRIX TABLE)
-
-Nhóm Phân hệ / Tính năng,Epic EHR,athenaOne,Oracle Health,FPT.eHospital,VNPT Healthcare,Phân loại Nghiệp vụ  
-1\. Tiếp đón & Đặt lịch (Patient Admin & Scheduling),"(Prelude, Cadence) 6","(athenaCollector) 3, 7",(Financial Ops / Reg) 8,(Tiếp nhận) 2,(VNPT HIS) 5,Nghiệp vụ Lõi (≥ 3 hệ thống)  
-2\. Hồ sơ Bệnh án điện tử (EMR / EHR Clinicals),(EpicCare) 6,(athenaClinicals) 9,(Clinical Suite) 4,"(EMR) 2, 10","(VNPT EMR/HIS) 5, 11",Nghiệp vụ Lõi (≥ 3 hệ thống)  
-3\. Quản lý Viện phí & Doanh thu (Billing / RCM),(Grand Central/ADT) 12,"(athenaCollector) 3, 13",(Financial Ops) 8,(Viện phí) 2,(VNPT HIS Viện phí) 5,Nghiệp vụ Lõi (≥ 3 hệ thống)  
-4\. Quản lý Dược & Đơn thuốc (Pharmacy & e-Prescribing),(Willow) 6,(Bản cơ bản) 9,(PharmNet) 4,(Quản lý Dược) 2,(VNPT HIS Dược) 5,Nghiệp vụ Lõi (≥ 3 hệ thống)  
-5\. Cổng thông tin Bệnh nhân (Patient Portal),(MyChart) 14,(athenaCommunicator) 9,(Consumer Exp) 15,(Hỗ trợ BN) 2,(VNPT HSSK) 16,Nghiệp vụ Lõi (≥ 3 hệ thống)  
-6\. Xét nghiệm & Chẩn đoán hình ảnh (LIS / PACS),(Tích hợp) 1,(Tích hợp Order) 17,(Interoperability) 18,(LIS / PACS) 2,"(VNPT LIS & RIS/PACS) 19, 20",Nghiệp vụ Lõi (≥ 3 hệ thống)  
-7\. Lịch hẹn thông minh AI (AI Waitlist Scheduling),❌,(Waitlist AI) 7,❌,❌,❌,Tính năng Nâng cao (1-2 hệ thống)  
-8\. Tự động dự đoán Copay & Claim Scrubbing AI,(AI Prior Auth) 21,"(AI Copay/Scrubbing) 13, 22",(GenAI Revenue) 8,❌,❌,Tính năng Nâng cao (1-2 hệ thống)  
-"9. Phân hệ Chuyên khoa sâu (ASAP, OpTime, Stork...)","(ASAP, OpTime...) 14, 23",❌,(Service Lines) 24,❌,❌,Tính năng Nâng cao (1-2 hệ thống)  
-10\. Quản trị Chuỗi cung ứng y tế doanh nghiệp (Supply Chain),(ERP Tích hợp) 6,❌,"(Fusion Cloud / NetSuite) 15, 25",❌,❌,Tính năng Nâng cao (1-2 hệ thống)  
-11\. Bệnh án Ký số Pháp lý & Liên thông Cổng BHYT Quốc gia,❌,❌,❌,(EMR Chữ ký số) 2,"(EMR Ký số, Cổng BHYT/Bộ Y tế) 11, 26",Tính năng Đặc thù / Nâng cao (1-2 hệ thống)  
-12\. Trạm Y tế xã phường & Phòng khám gia đình (HMIS / Home),❌,❌,❌,❌,"(VNPT HMIS & Home & Clinic) 26, 27",Tính năng Đặc thù / Nâng cao (1-2 hệ thống)
+| Nhóm Phân hệ / Tính năng | Epic EHR | athenaOne | Oracle Health | FPT.eHospital | VNPT Healthcare | Phân loại Nghiệp vụ |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1. Tiếp đón & Đặt lịch (Patient Admin & Scheduling) | (Prelude, Cadence) 6 | (athenaCollector) 3, 7 | (Financial Ops / Reg) 8 | (Tiếp nhận) 2 | (VNPT HIS) 5 | Nghiệp vụ Lõi (≥ 3 hệ thống) |
+| 2. Hồ sơ Bệnh án điện tử (EMR / EHR Clinicals) | (EpicCare) 6 | (athenaClinicals) 9 | (Clinical Suite) 4 | (EMR) 2, 10 | (VNPT EMR/HIS) 5, 11 | Nghiệp vụ Lõi (≥ 3 hệ thống) |
+| 3. Quản lý Viện phí & Doanh thu (Billing / RCM) | (Grand Central/ADT) 12 | (athenaCollector) 3, 13 | (Financial Ops) 8 | (Viện phí) 2 | (VNPT HIS Viện phí) 5 | Nghiệp vụ Lõi (≥ 3 hệ thống) |
+| 4. Quản lý Dược & Đơn thuốc (Pharmacy & e-Prescribing) | (Willow) 6 | (Bản cơ bản) 9 | (PharmNet) 4 | (Quản lý Dược) 2 | (VNPT HIS Dược) 5 | Nghiệp vụ Lõi (≥ 3 hệ thống) |
+| 5. Cổng thông tin Bệnh nhân (Patient Portal) | (MyChart) 14 | (athenaCommunicator) 9 | (Consumer Exp) 15 | (Hỗ trợ BN) 2 | (VNPT HSSK) 16 | Nghiệp vụ Lõi (≥ 3 hệ thống) |
+| 6. Xét nghiệm & Chẩn đoán hình ảnh (LIS / PACS) | (Tích hợp) 1 | (Tích hợp Order) 17 | (Interoperability) 18 | (LIS / PACS) 2 | (VNPT LIS & RIS/PACS) 19, 20 | Nghiệp vụ Lõi (≥ 3 hệ thống) |
+| 7. Lịch hẹn thông minh AI (AI Waitlist Scheduling) | ❌ | (Waitlist AI) 7 | ❌ | ❌ | ❌ | Tính năng Nâng cao (1-2 hệ thống) |
+| 8. Tự động dự đoán Copay & Claim Scrubbing AI | (AI Prior Auth) 21 | (AI Copay/Scrubbing) 13, 22 | (GenAI Revenue) 8 | ❌ | ❌ | Tính năng Nâng cao (1-2 hệ thống) |
+| 9. Phân hệ Chuyên khoa sâu (ASAP, OpTime, Stork...) | (ASAP, OpTime...) 14, 23 | ❌ | (Service Lines) 24 | ❌ | ❌ | Tính năng Nâng cao (1-2 hệ thống) |
+| 10. Quản trị Chuỗi cung ứng y tế doanh nghiệp (Supply Chain) | (ERP Tích hợp) 6 | ❌ | (Fusion Cloud / NetSuite) 15, 25 | ❌ | ❌ | Tính năng Nâng cao (1-2 hệ thống) |
+| 11. Bệnh án Ký số Pháp lý & Liên thông Cổng BHYT Quốc gia | ❌ | ❌ | ❌ | (EMR Chữ ký số) 2 | (EMR Ký số, Cổng BHYT/Bộ Y tế) 11, 26 | Tính năng Đặc thù / Nâng cao (1-2 hệ thống) |
+| 12. Trạm Y tế xã phường & Phòng khám gia đình (HMIS / Home) | ❌ | ❌ | ❌ | ❌ | (VNPT HMIS & Home & Clinic) 26, 27 | Tính năng Đặc thù / Nâng cao (1-2 hệ thống) |
 
 ### PHẦN 1: CÁC PHÂN HỆ LÕI BẮT BỤC (CORE MODULES \- PHẢI CÓ TRONG ĐỒ ÁN)
 
